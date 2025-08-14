@@ -67,7 +67,7 @@ cd SpringAIAgent
 - HttpClient pour les appels REST
 - Bootstrap / Tailwind pour le style (optionnel)
 
-```
+
 ![img_1.png](img_1.png)
 
 
