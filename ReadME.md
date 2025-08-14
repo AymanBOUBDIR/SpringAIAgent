@@ -67,12 +67,6 @@ cd SpringAIAgent
 - HttpClient pour les appels REST
 - Bootstrap / Tailwind pour le style (optionnel)
 
-## Installation
-
-1. Cloner le dépôt :
-```bash
-git clone https://github.com/ton-utilisateur/SpringAIAgentFrontEnd.git
-cd SpringAIAgentFrontEnd
 ```
 ![img_1.png](img_1.png)
 
